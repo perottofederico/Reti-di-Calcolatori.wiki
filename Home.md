@@ -3,6 +3,7 @@
 ### Introduzione
 Filmaniac è una semplice applicazione che permette di consultare e aggiornare due liste, una di film visti e una di film da vedere.
 
+Il comando `npm start` avvierà il server e il consumer di rabbitMQ.
 ***
 
 ## API REST Fornite
